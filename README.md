@@ -81,6 +81,7 @@
 | [0118-pascals-triangle](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0152-maximum-product-subarray) |
+| [0198-house-robber](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0347-top-k-frequent-elements) |
@@ -164,6 +165,7 @@
 | [0070-climbing-stairs](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0152-maximum-product-subarray) |
+| [0198-house-robber](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0198-house-robber) |
 | [0678-valid-parenthesis-string](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0678-valid-parenthesis-string) |
 ## Pigeonhole Principle
 |  |
