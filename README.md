@@ -64,6 +64,7 @@
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0012-integer-to-roman) |
+| [0070-climbing-stairs](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0202-happy-number) |
 | [0523-continuous-subarray-sum](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0836-rectangle-overlap](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0836-rectangle-overlap) |
@@ -160,6 +161,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0055-jump-game](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0152-maximum-product-subarray) |
 | [0678-valid-parenthesis-string](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0678-valid-parenthesis-string) |
@@ -280,4 +282,8 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
