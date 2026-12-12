@@ -78,6 +78,7 @@
 | [0027-remove-element](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0027-remove-element) |
 | [0055-jump-game](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0056-merge-intervals) |
+| [0064-minimum-path-sum](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0118-pascals-triangle](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0136-single-number) |
@@ -143,6 +144,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0994-rotting-oranges](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0994-rotting-oranges) |
@@ -164,6 +166,7 @@
 | [0005-longest-palindromic-substring](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0055-jump-game](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0152-maximum-product-subarray) |
