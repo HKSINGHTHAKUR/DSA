@@ -64,6 +64,7 @@
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0012-integer-to-roman) |
+| [0062-unique-paths](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0202-happy-number) |
 | [0523-continuous-subarray-sum](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0523-continuous-subarray-sum) |
@@ -162,6 +163,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0055-jump-game](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0152-maximum-product-subarray) |
@@ -288,4 +290,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0070-climbing-stairs) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
