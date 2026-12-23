@@ -49,6 +49,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0141-linked-list-cycle](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0141-linked-list-cycle) |
@@ -74,6 +75,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0027-remove-element) |
 | [0055-jump-game](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0055-jump-game) |
@@ -112,6 +114,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0055-jump-game) |
 | [0678-valid-parenthesis-string](https://github.com/HKSINGHTHAKUR/DSA/tree/master/0678-valid-parenthesis-string) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/HKSINGHTHAKUR/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
